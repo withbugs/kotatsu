@@ -1,0 +1,66 @@
+{
+  "source": "ai-generated",
+  "visualMode": "photorealistic",
+  "volume": "vol-006",
+  "article": "winter-clothes-familiar-color",
+  "githubIssue": 156,
+  "editorialIntent": "隣り合う布と室内の光で、着慣れた緑の色合いが変わって見える楽しさを伝える。",
+  "subject": "開いた引き出しで、着慣れた緑のニットの両隣に濃い灰色と生成りのパンツがある。",
+  "setting": "2026年12月2日公開。日本の温帯域の十二月初め、冷え込む朝を想定した架空の室内。地域や当日の天候は特定しない。",
+  "composition": "横長4:3。引き出しを斜めに見込む近景。中央に緑の袖口を置き、引き出しの縁の対角線と窓からの斜光で、三色の布へ視線を導く。",
+  "compositionFamily": "object-narrative",
+  "sceneFamily": "interior",
+  "perspective": "high-angle",
+  "humanPresence": "none",
+  "cameraDistance": "close",
+  "visualTemperature": "cool",
+  "visualDensity": "dense",
+  "dominantPalette": [
+    "muted pine green",
+    "charcoal gray",
+    "ecru",
+    "blue gray"
+  ],
+  "colorMood": "青灰色の家具と冷たい室内の陰に、低い朝の光が当たった編み目と生成りの織地が浮かぶ。",
+  "creativeRationale": "服を選ぶ直前の引き出しに寄ると、本文の主題である三色の隣り合いと、編み目が拾う光が一枚で見える。写真調の近景で毛羽のあるニットと織地の違いを描いた。",
+  "generationMode": "built-in image_gen",
+  "finalPrompt": "Use case: photorealistic-natural. Create a single landscape 4:3 editorial hero for the Japanese lifestyle feature ‘冬の服に、いつもの色を残す’. Scene: early December in an ordinary Japanese home's bedroom, framed at drawer height slightly looking down along the open top drawer of a painted blue-gray clothes chest close to a window. A worn, recognizably long-sleeved muted pine-green wool crewneck with one bent ribbed cuff lies in the drawer between folded charcoal-gray trousers and folded ecru trousers. The three are casually arranged at slightly different depths, unmistakably clothes in daily use. Keep all three overlapping color edges and the cuff clustered in the middle 65% of both picture axes for centered article and card crops. Let the drawer rim and front visibly support the fabrics and provide a diagonal into the frame. Use soft, low, raking winter morning window light crossing the knit and the two neighboring colors into cooler room shadow so the fuzzy green fibers look lighter in the light and deeper alongside ecru; retain detail in the charcoal. A small edge of window frame is enough. Photorealistic, close oblique viewpoint, tactile wool ribbing versus smooth woven fabric, quiet unstyled folds, soft tonal transitions, cool-neutral overall. No people, hands, letters, labels, logos, watermarks, graphic panels, overhead flat lay, display table, merchandise staging, snow or holiday decorations. All clothes remain supported by the drawer. Render one cohesive image with no borders.",
+  "promptSummary": "十二月初めの窓辺。青灰色の引き出しで、緑のニットと濃い灰色・生成りのパンツに低い朝の光が斜めに当たる。",
+  "caption": "朝の窓辺。濃い灰色と生成りのパンツの間で、緑のニットの編み目が光を拾う。AI生成ビジュアル。",
+  "seasonalContext": "2026年12月2日公開。日本の温帯域の十二月初め、冷え込む朝を想定した架空の室内。地域や当日の天候は特定しない。",
+  "seasonalCues": [
+    "毛羽のある長袖ニットと、目の詰まった織地のパンツが並ぶ。",
+    "窓からの低い朝の光が布の表面を斜めに通り、室内側に青みのある陰が残る。"
+  ],
+  "seasonalAvoid": [
+    "盛夏を思わせる強い頭上光や薄手の夏服。",
+    "積雪で地域を固定する屋外風景や、クリスマス・歳末セールの装飾。"
+  ],
+  "seasonalityReviewedBy": "agent:visual-editor",
+  "avoid": [
+    "実在ブランドのロゴ、店舗の看板、著名人の顔や可読文字。",
+    "色見本表、診断チャート、商品カタログ風の演出、衣服や私物の床置き。"
+  ],
+  "similarityReviewedAgainst": [
+    "a-few-words-of-appreciation",
+    "read-how-a-tool-is-made",
+    "words-for-an-unfinished-book"
+  ],
+  "visualDifference": "扉を挟む二人のイラストと読書中の一人を捉えた中広景から、無人の引き出しの近景へ移した。鉄瓶の近景とは、円形の敷き台と器の輪郭から引き出しの対角線と連なる三色の布へ画面の組み立てを変えた。",
+  "sameCategoryReviewedAgainst": "fasten-the-front",
+  "categoryVisualDifference": "直前のSTYLEは着席した専属モデルが前立てに手を添える目線の高さの中景だった。今回は無人の引き出しを斜め上から見る冷色寄りの近景で、画面を三色の布が満たす。構図、視点、人物区分、距離、色温度、密度の6軸が異なる。前々号のSTYLEで描いた通路の歩行や薄い羽織とも異なる。",
+  "diversityReview": "直近2号のSTYLEは人物の着用場面。新しい画像では服を選ぶ場面を引き出しだけで描き、Vol.006の屋外の人物を描いたカバーにも変化をつけた。",
+  "reviewedBy": "agent:visual-editor",
+  "imageReview": {
+    "dimensions": "1448x1086",
+    "seasonality": "長袖ニットの袖口、毛羽のある編み目、布を斜めに横切る窓光を原寸で確認。",
+    "anatomyAndIdentity": "人物や手は画面に含まれず、モデル参照は使用していない。",
+    "textAndBrands": "服、家具、窓に可読文字、ロゴ、透かしは見られない。",
+    "cropping": "PC・スマホ相当の4:3と16:10の中央トリミングで、緑の袖口と灰色・生成りの双方が識別できることを確認した。"
+  },
+  "readerComfort": {
+    "reviewedBy": "agent:visual-editor",
+    "hygieneSensitiveItemsOnFloor": [],
+    "placementNotes": "ニットとパンツは青灰色の家具の開いた引き出しに収まっている。手前の縁と取っ手で収納面がわかる。"
+  }
+}
