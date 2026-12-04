@@ -1,0 +1,65 @@
+{
+  "source": "ai-generated",
+  "visualMode": "photorealistic",
+  "volume": "vol-006",
+  "article": "one-ingredient-next-meal",
+  "githubIssue": 157,
+  "editorialIntent": "手元のひよこ豆が、次の食卓で温かい一品になる様子を伝える。",
+  "subject": "青灰色のニットを着た人が、ひよこ豆と玉ねぎの汁ものを入れた生成りの椀を両手で運ぶ。",
+  "setting": "2026年12月7日公開。日本の十二月初め、日が低くなった頃の架空の台所。",
+  "composition": "横長4:3。胴から手元までを斜め前方から捉える中景。画面中央の椀と両手に視線を集め、脇に窓辺の余白、手前に清潔な調理台を残した。",
+  "compositionFamily": "human-action",
+  "sceneFamily": "interior",
+  "perspective": "high-angle",
+  "humanPresence": "anonymous",
+  "cameraDistance": "medium",
+  "visualTemperature": "mixed",
+  "visualDensity": "balanced",
+  "dominantPalette": [
+    "slate blue",
+    "soft gray",
+    "ivory",
+    "chickpea beige"
+  ],
+  "colorMood": "青灰色の編み地とやわらかな窓光の中で、汁と豆の淡い琥珀色が見える。",
+  "creativeRationale": "記事の結びにある、椀を両手で食卓へ運ぶ場面を選んだ。椀の中に豆と玉ねぎが見える高さから捉え、棚にあった一品が食事になる流れを手の動きで伝える。",
+  "generationMode": "built-in image_gen",
+  "finalPrompt": "Use case: photorealistic-natural. Generate one 4:3 landscape editorial hero for KOTATSU, a Japanese lifestyle magazine. Early December, late afternoon in a modest contemporary Japanese home kitchen. At the end of preparing an ordinary meal, an anonymous adult in a muted slate-blue ribbed winter pullover carries one off-white ceramic bowl of clear onion soup with clearly recognizable tan chickpeas to the table, cradling it naturally with two anatomically correct hands. Crop the person below the shoulders, with the two hands and the bowl wholly readable, hands under and at the opposite sides of the bowl. A few translucent onion slices in the bowl, a whisper of steam rising clearly against a quiet midtone, and low soft side light from a window. At a gently elevated bowl-level oblique view, frame a medium view of the torso, both forearms, and bowl as a visible everyday action, with the bowl around the center and sufficient crop margins vertically and horizontally for an editorial card. The edge and top of a clean pale kitchen work surface sit immediately below the bowl. A softly defocused simple wall and quiet cool winter daylight give breathing room, the chickpeas and light ceramic provide restrained warmth. Tactile realistic knit and ordinary ceramic, soft colors, no staged food styling or promotional look. Only one dish. No visible face, jewelry, text, logo, packaging, watermark, cutlery suspended in air, floor-level food, decorative garnish, snow, holiday decor, hard overhead summer sun, or cold drinks.",
+  "promptSummary": "初冬の窓光が入る台所で、青灰色のニットを着た人がひよこ豆と玉ねぎの汁ものを両手で運ぶ。",
+  "caption": "棚にあったひよこ豆を玉ねぎの汁に加え、湯気の立つ椀を食卓へ運ぶ。AI生成ビジュアル。",
+  "seasonalContext": "2026年12月7日公開。日本の十二月初め、日が低くなった頃の架空の台所。",
+  "seasonalCues": [
+    "厚みのある長袖のリブ編みニット。",
+    "椀の汁ものから上る湯気と、窓から横に差し込むやわらかな光。"
+  ],
+  "seasonalAvoid": [
+    "強い頭上光、薄手の夏服、冷たい飲み物の結露。",
+    "雪景色やクリスマス装飾で地域や行事を限定する演出。"
+  ],
+  "seasonalityReviewedBy": "agent:visual-editor",
+  "avoid": [
+    "実在ブランドのロゴ、店名、可読文字、著名人の顔。",
+    "食品の床置き、食材の在庫を並べる構図、品数の多い食卓。"
+  ],
+  "similarityReviewedAgainst": [
+    "winter-clothes-familiar-color",
+    "a-few-words-of-appreciation",
+    "read-how-a-tool-is-made"
+  ],
+  "visualDifference": "直前の引き出しと鉄瓶は近景で物の表面を見せる構図。今回は中景で両手が椀を支える動作を主題にした。二人の室内イラストに対しては、一人の胴と手元に寄り、湯気と豆を写真調で描いた。",
+  "sameCategoryReviewedAgainst": "a-place-to-write",
+  "categoryVisualDifference": "前号LIFEの書く場所を描いた暖色の机上イラストから、台所で椀を運ぶ人の中景に移した。媒体、構図、距離、色温度、人物区分の5軸を変えた。前々号LIFEの雨上がりに靴と鞄を棚に置いた無人の広景とも、距離と主題が異なる。",
+  "reviewedBy": "agent:visual-editor",
+  "imageReview": {
+    "dimensions": "1448x1086",
+    "seasonality": "長袖の厚手ニット、湯気、窓から入るやわらかな横光を原寸で確認した。",
+    "anatomyAndIdentity": "両手と椀の接触、指の形を確認した。顔は画面外で、人物参照は使用していない。",
+    "textAndBrands": "衣服、器、背景に可読文字、ロゴ、透かしは見られない。",
+    "cropping": "PC幅とスマホ幅の4:3、および16:10の中央トリミングを目視し、両手と椀、豆が読めることを確認した。"
+  },
+  "readerComfort": {
+    "reviewedBy": "agent:visual-editor",
+    "hygieneSensitiveItemsOnFloor": [],
+    "placementNotes": "汁ものは両手で支えた陶器の椀に入っている。手前の平らな面は清潔な調理台。"
+  }
+}

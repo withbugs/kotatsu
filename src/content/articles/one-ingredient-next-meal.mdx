@@ -7,8 +7,8 @@ kind: feature
 template: feature
 status: draft
 publishAt: "2026-12-07T00:00:00+09:00"
-heroImage: "__AI_VISUAL_PENDING__"
-heroAlt: "初冬の台所と食材を題材にしたAI生成ビジュアルを制作予定"
+heroImage: "/images/articles/one-ingredient-next-meal-hero.png"
+heroAlt: "青灰色のニットを着た人が、ひよこ豆と玉ねぎの汁ものから湯気が立つ椀を両手で持つAI生成ビジュアル"
 editorial:
   issueNumber: 157
   approvedPlan: "docs/editorial/plans/vol-006.md"
@@ -23,21 +23,20 @@ editorial:
     crossVolumeDecision: not-applicable
 visual:
   source: ai-generated
-  mode: pending
-  promptSummary: "初冬の台所で、手元のひよこ豆を次の食事の一品に使おうと思いつく場面。食材は用途のわかる清潔な調理面や器に置く。"
-  intent: "手元の食材ひとつから、次に食べたい一皿が浮かぶ。献立が決まりきる前の余白と、ふだんの台所の気配を残す。"
-  seasonalContext: "十二月初旬の日本の室内。冷え込みや天候の地域差を踏まえ、架空の台所の季節感として描く。"
+  mode: photorealistic
+  promptSummary: "初冬の窓光が入る台所で、青灰色のニットを着た人がひよこ豆と玉ねぎの汁ものを両手で運ぶ。"
+  intent: "手元のひよこ豆が、次の食卓で温かい一品になる様子を伝える。"
+  seasonalContext: "2026年12月7日公開。日本の十二月初め、日が低くなった頃の架空の台所。"
   seasonalCues:
-    - "低い角度から入る初冬のやわらかな光"
-    - "温かい汁もののかすかな湯気や、ふだん使いの織り布の厚み"
+    - "厚みのある長袖のリブ編みニット。"
+    - "椀の汁ものから上る湯気と、窓から横に差し込むやわらかな光。"
   seasonalAvoid:
-    - "盛夏の正午を思わせる強い頭上光や冷たい飲み物の結露"
-    - "雪景色やクリスマス装飾で地域や行事を限定する演出"
+    - "強い頭上光、薄手の夏服、冷たい飲み物の結露。"
+    - "雪景色やクリスマス装飾で地域や行事を限定する演出。"
+  seasonalityReviewedBy: agent:visual-editor
   avoid:
-    - real brand logos
-    - real store signage
-    - celebrity likeness
-    - "食品の床置き、食材を並べた在庫点検、品数の多い食卓"
+    - "実在ブランドのロゴ、店名、可読文字、著名人の顔。"
+    - "食品の床置き、食材の在庫を並べる構図、品数の多い食卓。"
 tags:
   - 食卓
   - ひよこ豆
