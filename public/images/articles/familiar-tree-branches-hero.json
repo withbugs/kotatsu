@@ -1,0 +1,65 @@
+{
+  "source": "ai-generated",
+  "visualMode": "collage",
+  "volume": "vol-006",
+  "article": "familiar-tree-branches",
+  "githubIssue": 158,
+  "editorialIntent": "見慣れた木の一箇所に目がとまり、別の時間にもふと見たくなる余韻を伝える。",
+  "subject": "窓の向こうの木。葉に重なる枝と空へ伸びる枝が、画面の中央で分かれる。",
+  "setting": "2026年12月12日公開。日本の十二月、雪のない一日の午後を想定した架空の住宅地。",
+  "composition": "横長4:3。窓の縁から木をわずかに見上げる近景。中央の枝分かれから視線を左右へ導き、下部の屋根で住宅地だとわかるようにした。",
+  "compositionFamily": "editorial-collage",
+  "sceneFamily": "nature",
+  "perspective": "low-angle",
+  "humanPresence": "none",
+  "cameraDistance": "close",
+  "visualTemperature": "cool",
+  "visualDensity": "balanced",
+  "dominantPalette": [
+    "pale blue-gray",
+    "slate",
+    "faded olive",
+    "muted ochre"
+  ],
+  "colorMood": "淡い青灰色の空と陰に、枝の片面と数枚の葉の黄土色が差す。紙の繊維と重なりが見える。",
+  "creativeRationale": "朝は影に見えた枝に午後の光が届く、という本文の観察を一画面にした。枝の明るい面と陰を別の紙で重ね、葉に隠れる線と空に出る線を目でたどれるようにした。",
+  "generationMode": "built-in image_gen",
+  "finalPrompt": "Use case: illustration-story. Create a finished landscape 4:3 hero for a Japanese independent editorial magazine's WEEKEND article about noticing the fork of a familiar tree in December. A close, slightly upward view from an ordinary home window onto one tree in an invented Japanese residential neighborhood. A clearly readable asymmetric Y-shaped junction near the center, one limb passing behind a few softly overlapping clusters of remaining leaves and the other visibly extending into open pale winter sky. Show pale oblique afternoon light catching one edge of the fork while the opposite face stays in blue-gray shade, evoking how the same shape looked different in morning silhouette. A quiet slate roofline low in the picture and a very slim suggestion of a window edge give residential scale; the tree stays the focus. Render as an original handmade editorial cut-paper collage with visibly layered matte papers, irregular hand-cut edges, restrained ink or dry pigment, and gentle paper grain. Palette of pale blue-gray, slate, faded olive and a touch of muted ochre. Keep the fork and nearby leaves well within the center for mobile crops. No text, people, logos, landmarks, snow, holiday decor, full summer canopy or high overhead sunshine.",
+  "promptSummary": "十二月の住宅地の窓から、葉が残る木の枝分かれと低い午後の斜光を、重ねた紙で描く。",
+  "caption": "午後の光が枝の片側に届き、葉の間からいつもの木の分かれ目が見えてくる。AI生成ビジュアル。",
+  "seasonalContext": "2026年12月12日公開。日本の十二月、雪のない一日の午後を想定した架空の住宅地。",
+  "seasonalCues": [
+    "低い午後の斜光が枝の片側を照らし、青灰色の陰と隣り合う。",
+    "くすんだ緑と黄土色の葉がところどころに残り、隙間から細い枝と淡い空が見える。"
+  ],
+  "seasonalAvoid": [
+    "盛夏の強い頭上光や、枝を覆い隠す一面の濃緑。",
+    "積雪、全面的な落葉、クリスマス装飾で地域や時期を限定する演出。"
+  ],
+  "seasonalityReviewedBy": "agent:visual-editor",
+  "avoid": [
+    "実在の名所とわかるランドマーク、可読文字、看板、ロゴ、透かし。",
+    "人物、店内の掲示板、室内の読書、茶器の静物が主役の構図。"
+  ],
+  "similarityReviewedAgainst": [
+    "one-ingredient-next-meal",
+    "winter-clothes-familiar-color",
+    "a-few-words-of-appreciation"
+  ],
+  "visualDifference": "椀を運ぶ両手、引き出しの編み地、人物が立つ室内に対し、淡い空を背景に枝の線をたどる無人の紙コラージュにした。",
+  "sameCategoryReviewedAgainst": "read-a-local-notice",
+  "categoryVisualDifference": "前号の掲示板を目の高さから捉えた写真調の室内中景から、枝を見上げる屋外の紙コラージュの近景へ移った。媒体、構図、場所、視点、距離、画面密度を変えた。前々号の住宅地の道を見下ろす広景とも、距離と見上げる方向が異なる。",
+  "reviewedBy": "agent:visual-editor",
+  "imageReview": {
+    "dimensions": "1448x1086",
+    "seasonality": "原寸で、葉が残る部分と空に出た細枝、低い光と青灰色の陰を確認した。",
+    "anatomyAndIdentity": "人物や人物参照を使用していない。枝分かれと葉の重なりを確認した。",
+    "textAndBrands": "可読文字、ロゴ、透かし、特定の場所が分かるランドマークは見られない。",
+    "cropping": "PCとスマホ相当の4:3、横長カードの16:10中央トリミングを作り、すべてで枝の分かれ目、葉、光と陰が見えることを確認した。"
+  },
+  "readerComfort": {
+    "reviewedBy": "agent:visual-editor",
+    "hygieneSensitiveItemsOnFloor": [],
+    "placementNotes": "木、窓枠、屋根が見える構図で、私物や飲食物は描いていない。"
+  }
+}
