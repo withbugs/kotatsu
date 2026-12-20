@@ -7,8 +7,8 @@ kind: feature
 template: feature
 status: draft
 publishAt: "2026-12-23T00:00:00+09:00"
-heroImage: "__AI_VISUAL_PENDING__"
-heroAlt: "記事の場面を描くAI生成ビジュアルを準備中"
+heroImage: "/images/articles/check-pencil-lead-before-replacing-hero.png"
+heroAlt: "濃い紫のセーターを着た架空の人物が、机でシャープペンシルと半透明の替芯ケースを見比べるAI生成ビジュアル"
 editorial:
   issueNumber: 160
   approvedPlan: "docs/editorial/plans/vol-006.md"
@@ -23,16 +23,17 @@ editorial:
     crossVolumeDecision: not-applicable
 visual:
   source: ai-generated
-  mode: pending
-  promptSummary: "十二月の室内で短いメモを書こうとした人が、手元のシャープペンシルと替芯のケースを確かめる場面。Vol.006のSHOPPING専属モデル枠。登録モデルの選定と構図はビジュアル編集で決める。"
-  intent: "買い物に出る前に手元の道具を確認する、短い中断を描く。書きかけのメモと筆記具から、いま何をしようとしていたかを伝える。"
-  seasonalContext: "十二月下旬の日本を想定した架空の室内。地域、気温、天候を特定しない。"
+  mode: photorealistic
+  promptSummary: "十二月下旬の室内で、架空の専属AIモデル KEI が、短いメモを書こうとした手を止め、シャープペンシルと替芯のケースを見比べる。"
+  intent: "買い物の前に手元の一本を確かめる短い中断を、道具へ落ちる視線と、机に残るメモと封筒で描く。"
+  seasonalContext: "2026年12月23日に公開する記事のため、十二月下旬の日本の架空の住まいを想定した。窓から低い昼光が入る室内で、地域や気温、屋外の天候は特定しない。"
   seasonalCues:
-    - "袖口は手元の動きを妨げない長袖。目の詰まったニットや中厚の織地が室内着の候補。"
-    - "窓から入る昼光は低い角度。紙の白さと、光が届きにくい面との差に冬の室内らしさがある。"
+    - "目の詰まった濃い紫の長袖ニットと、襟元にのぞく生成りの重ね着。"
+    - "横から入る低い昼光が机を斜めに横切り、窓側と部屋の奥に明暗差がある。"
   seasonalAvoid:
-    - "真夏のような頭上光、室内での過度な厚着、積雪や年末休暇を前提とする演出。"
-    - "クリスマス装飾や歳末セールの表示が場面を占めること。"
+    - "真夏のような頭上光や半袖、室内での厚いコートや防寒着。"
+    - "積雪や年末休暇を当然とする描写、クリスマス装飾や歳末セールの表示。"
+  seasonalityReviewedBy: "agent:visual-editor"
   avoid:
     - real brand logos
     - real store signage

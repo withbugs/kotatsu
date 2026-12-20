@@ -1,0 +1,76 @@
+{
+  "source": "ai-generated",
+  "visualMode": "photorealistic",
+  "volume": "vol-006",
+  "article": "check-pencil-lead-before-replacing",
+  "githubIssue": 160,
+  "editorialIntent": "買い物の前に手元の一本を確かめる短い中断を、道具へ落ちる視線と、机に残るメモと封筒で描く。",
+  "subject": "架空の専属AIモデル KEI が右手のシャープペンシルと左手の替芯ケースに視線を落とす。無地の封筒と、かすかな線が一本残るメモ帳が机にある。",
+  "setting": "十二月下旬の昼。架空の日本の住まいにある、灰色の天板の書き物机。左の窓から光が差し込む。",
+  "composition": "横長4:3。着席した人物を目線の高さの中景で捉え、顔、視線の先にある両手と筆記具、机上の紙を中央に収める。",
+  "compositionFamily": "human-action",
+  "sceneFamily": "interior",
+  "perspective": "eye-level",
+  "humanPresence": "roster-model",
+  "cameraDistance": "medium",
+  "visualTemperature": "neutral",
+  "visualDensity": "airy",
+  "dominantPalette": [
+    "heather plum",
+    "pale gray",
+    "ivory",
+    "muted slate blue",
+    "graphite"
+  ],
+  "colorMood": "濃い紫のニットを軸に、灰色の天板と生成りの紙を低い自然光で照らす。",
+  "modelId": "K-05-KEI",
+  "creativeRationale": "道具を手入れする人物像を持つKEIを選んだ。視線と両手を一画面に入れ、使いづらさに気づいた人が次に何を見るのかを伝える。書きかけのメモと封筒が、手を止める直前の用事を示す。",
+  "generationMode": "built-in image_gen",
+  "initialPrompt": "Use case: photorealistic-natural\nAsset type: Original KOTATSU lifestyle feature hero, horizontal 4:3 where available. One continuous, natural editorial scene.\nInput image: the attached fictional AI roster sheet is an identity reference only for K-05-KEI. Keep his apparent age (58), broad stocky build, round face, deep laugh lines, close cropped salt-and-pepper hair, short gray beard and mustache. No real person references. Recreate his identity in a new setting and wardrobe; never reproduce any sheet panel or generate a triptych.\nScene and action: An ordinary Japanese home in late December at midday. While making a short reminder, KEI has paused to compare the mechanical pencil that stopped writing with its replacement-lead case. Seated at a clean matte pale-gray laminate writing desk, he looks intently down at the tools; the visible face, directed gaze and ordinary action tell the story. One hand holds an unbranded slim charcoal mechanical pencil with a clipped barrel, narrow metal conical writing tip and rear push button; the other holds one modest rectangular transparent smoky-blue lead case horizontally at desk height. The closed case shows several thin, parallel charcoal leads through its translucent lid, has no label, and remains conspicuously shorter than the pencil. The two items are visibly separate and neither is being disassembled. On the desk immediately beneath are a small notepad with just one short faint pencil test stroke (no letters) and a plain cream envelope. Nothing sits on the floor.\nFraming: Seated eye-level, three-quarter front view, medium distance; crown, near eye, beard, shoulders, both separate hands, pencil, case and paper all clearly inside the central 4:3 area with breathing room above hair and below hands. The uncluttered writing surface is in the lower third and the man is the focus, not a product closeup. Make pencil tip and both hands readable even at narrow mobile size. Natural relaxed grip and fingers, true object scale, no forced pose or eye contact with camera.\nLight and color: Low slanting winter light enters from the side, gently warming an off-white wall while the desk and shadows are a cool pale gray. KEI wears a muted heather plum midweight knit with fitted ribbed long cuffs and a sliver of an ecru undershirt at the crew neck; no outerwear indoors. Natural skin texture, aubergine knit, charcoal graphite, pale gray desktop, ivory paper, muted slate-blue case. Soft photographic grain and ordinary wear in the room.\nAvoid: Logos, typography, readable writing or numbers, watermark, real stationery product lookalikes, holiday decorations, sale signs, snow, overhead summer light, outdoor gardening, brown wooden tabletop still life, notices on a gray bulletin board, green sofa, books, kettle, fashion posing, exaggerated film lighting or extra people.",
+  "finalPrompt": "Refine the first image, an original fictional KOTATSU editorial hero. The second image is the fictional model K-05-KEI reference sheet, identity only. Keep the first image's exact late-December Japanese home, muted plum crew-neck knit, pale gray desk, low winter sidelight, recognizable short gray beard, round face with deep laugh lines and salt-and-pepper buzz cut, downward gaze, and ordinary unposed inspection of the unbranded graphite mechanical pencil and translucent slate-blue replacement-lead case. Keep the white memo pad with a single faint test mark and the plain cream envelope on the desk. One horizontal 4:3 image, no text or logos. Pull back the camera by about 15–20% at the same seated eye level and reframe: the entire crown must have at least 8% clear space above it, and the paper and envelope must have space below them. Make sure the pencil tip and both natural hands stay within the central 75% of the frame, and both the pencil and the shorter case remain easily recognizable at mobile reading width. The tapered pencil cone terminates in a narrow metal guide with no black graphite visibly projecting from it. Preserve the separate desk-level gestures, texture, clothing and natural daylight. Nothing personal on the floor. Do not add objects, people, decoration, writing, digits, or watermarks.",
+  "promptSummary": "十二月下旬の室内で、架空の専属AIモデル KEI が、短いメモを書こうとした手を止め、シャープペンシルと替芯のケースを見比べる。",
+  "caption": "窓から昼の光が差す机で、架空の専属モデル KEI が短いメモの途中で手を止め、シャープペンシルと替芯ケースを見比べる。AI生成ビジュアル。",
+  "seasonalContext": "2026年12月23日に公開する記事のため、十二月下旬の日本の架空の住まいを想定した。窓から低い昼光が入る室内で、地域や気温、屋外の天候は特定しない。",
+  "seasonalCues": [
+    "目の詰まった濃い紫の長袖ニットと、襟元にのぞく生成りの重ね着。",
+    "横から入る低い昼光が机を斜めに横切り、窓側と部屋の奥に明暗差がある。"
+  ],
+  "seasonalAvoid": [
+    "真夏のような頭上光や半袖、室内での厚いコートや防寒着。",
+    "積雪や年末休暇を当然とする描写、クリスマス装飾や歳末セールの表示。"
+  ],
+  "seasonalityReviewedBy": "agent:visual-editor",
+  "avoid": [
+    "real brand logos",
+    "real store signage",
+    "celebrity likeness",
+    "recognizable product designs",
+    "readable text or numbers",
+    "reference-sheet reuse",
+    "personal items directly on the floor",
+    "product advertising or testimony"
+  ],
+  "similarityReviewedAgainst": [
+    "old-calendar-beside-the-date",
+    "familiar-tree-branches",
+    "one-ingredient-next-meal"
+  ],
+  "visualDifference": "直近3本の実画像を比較。暦の紙肌の接写、枝を見上げる屋外コラージュ、両手に抱えたスープの器から、着席する人物の顔と視線、別々の道具を持つ両手が見える目線の高さの中景に切り替えた。",
+  "sameCategoryReviewedAgainst": "read-how-a-tool-is-made",
+  "categoryVisualDifference": "Vol.005の黒い鉄瓶の静物から、顔と二つの筆記具の関係が見える生活動作へ変更した。構図、視点、カメラ距離、色温度、画面密度、人物の有無が異なる。Vol.004の着席する人物の紙コラージュでは袖口と膝周りの布を見せていた。今回は人物の視線を手に持つ道具へつなぎ、メモを書こうとした机まで見せる。",
+  "referenceSheetUse": "docs/editorial/models/references/k-05-kei.png を、見た目58歳、短い白髪混じりの髪、丸い顔と目尻の皺、短い灰色の髭、厚みのある体格の同一性参照として使用した。",
+  "reviewedBy": "agent:visual-editor",
+  "generatedAt": "2026-12-20T18:01:59+09:00",
+  "imageReview": {
+    "dimensions": "1448x1086",
+    "seasonality": "長袖のニットと薄い重ね着、紙と机を斜めに照らす低い昼光を原寸で確認した。厚い上着や祝祭装飾は見られない。",
+    "anatomyAndIdentity": "顔の輪郭、目元、髪と髭の色、年齢線、肩の厚みを参照シートと照合した。両腕と手指に自然な重なりがあり、両手がそれぞれ別の道具を支えている。目視上、既知の実在人物への明らかな類似は見られない。",
+    "textAndBrands": "文具の本体とケース、服、紙、背景に実在ブランドの表示や読める文字・数字は見られない。",
+    "retiredPatterns": "掲示板に並ぶ色紙、緑のソファで読書する人物、淡い敷物上の黒い鉄瓶は画面にない。"
+  },
+  "readerComfort": {
+    "reviewedBy": "agent:visual-editor",
+    "hygieneSensitiveItemsOnFloor": [],
+    "placementNotes": "筆記具と替芯ケースは両手で支えられ、メモ帳と封筒は清潔な机の天板にある。鉢と受け皿は窓台にある。"
+  }
+}
