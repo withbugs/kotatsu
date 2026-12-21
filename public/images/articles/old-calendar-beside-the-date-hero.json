@@ -1,0 +1,66 @@
+{
+  "source": "ai-generated",
+  "visualMode": "photorealistic",
+  "volume": "vol-006",
+  "article": "old-calendar-beside-the-date",
+  "githubIssue": 159,
+  "editorialIntent": "二色の日付を見比べるうちに、同じ紙の別の情報へ目を移したくなる静かな時間を伝える。",
+  "subject": "一枚の紙に刷った赤と黒の幾何学模様の二列と、余白にある黄土色の印。",
+  "setting": "2026年12月17日公開。日本の十二月を想定した現代の室内。窓辺の青灰色の机に低い昼光が当たる。",
+  "composition": "横長4:3。紙面のすぐ上から斜めに寄り、中央の二列と間隔を空けた黄土色の印を一画面に入れた。",
+  "compositionFamily": "material-study",
+  "sceneFamily": "interior",
+  "perspective": "detail",
+  "humanPresence": "none",
+  "cameraDistance": "close",
+  "visualTemperature": "mixed",
+  "visualDensity": "balanced",
+  "dominantPalette": [
+    "warm ivory",
+    "brick vermilion",
+    "charcoal",
+    "slate blue",
+    "ochre"
+  ],
+  "colorMood": "青灰色の机と窓の陰の中で、生成りの紙に赤と黒のインクのかすれが見える。",
+  "creativeRationale": "赤と黒の列を見比べたあと、余白の印へ視線が動く配置で、日付を探しに来た人が広告にも目を留める記事の流れを表した。紙の繊維とインクを写真調で描き、紙面の細部に寄って読む距離を見せた。",
+  "generationMode": "built-in image_gen",
+  "finalPrompt": "Use case: photorealistic-natural. Asset: a landscape 4:3 KOTATSU culture article hero with a crop-safe central subject, an editorial study of paper and two inks in a Japanese room in December. Make an original contemporary letterpress color proof on a single flat sheet of warm ivory uncoated paper, fully supported by a clean matte slate-blue writing desk. Low oblique near-paper camera, close enough to see grain. Two parallel bands of small, repeated brick-vermilion and charcoal squares, dots and short horizontal dashes loosely evoke two neighboring date registers, and the eye then finds a separate small imperfect ochre rectangle stamped in the blank margin. The forms are abstract and widely spaced, never characters or numbers. Keep the red and charcoal bands and the ochre mark within the central 65% of the image so both survive a centered crop and are legible as forms at phone width. Keep a clear paper edge and let the desk surface recede toward a softly defocused modern window. Side light from a low winter sun makes a long soft-edged shadow across the sheet. Cool blue-gray light and a small trace of window condensation at the very back suggest indoor December, without dominating. The ink should feel absorbed into paper, with small tactile imperfections. Quiet graphic balance with ivory, carbon black, iron red and cool slate. No dragon, artwork, calendar grid or document facsimile, lettering, digits, diagrams, readable names, branding, watermark, people, hands, floor, coffee, festive decorations or fake antiquing. Image only.",
+  "promptSummary": "十二月の窓辺の机で、赤と黒の幾何学模様を二列刷った紙と、余白の黄土色の印を紙面の近くから描く。",
+  "caption": "赤と黒の列を追っていくと、紙の余白にある黄土色の印に目が留まる。AI生成ビジュアル。",
+  "seasonalContext": "十二月の日本を想定した室内。地域や当日の気温、天候を特定しない。",
+  "seasonalCues": [
+    "低い角度から差す柔らかな昼光と、紙を斜めに横切る長い影。",
+    "窓ガラスの端に残る結露と、机の青灰色の陰。"
+  ],
+  "seasonalAvoid": [
+    "盛夏の強い照り返しや、一面の積雪で季節や地域を決めつける演出。",
+    "クリスマス装飾や歳末セールを主役にする演出。"
+  ],
+  "seasonalityReviewedBy": "agent:visual-editor",
+  "avoid": [
+    "史料画像、龍、暦の罫線、可読文字や数字、実在旅館の屋号と住所、ロゴ、透かし。",
+    "人物、掲示板、ソファでの読書、円形の敷物と鉄瓶、紙や私物の床置き。"
+  ],
+  "similarityReviewedAgainst": [
+    "familiar-tree-branches",
+    "one-ingredient-next-meal",
+    "winter-clothes-familiar-color"
+  ],
+  "visualDifference": "直近の枝のコラージュ、椀を持つ両手の中景、引き出しの編み地から、机上の一枚の紙と赤黒の二列へ移った。紙面すれすれの視点で、小さな印を目で追えるようにした。",
+  "sameCategoryReviewedAgainst": "words-for-an-unfinished-book",
+  "categoryVisualDifference": "前号のソファで本を開く人物の暖色の中景から、人物のいない印刷面の接写へ移り、冬の青灰色の陰と紙の色を同居させた。前々号の照明をつける手を描いたイラストに対しても、写真調の紙面とインクを主題にした。",
+  "reviewedBy": "agent:visual-editor",
+  "imageReview": {
+    "dimensions": "1448x1086",
+    "seasonality": "原寸で窓ガラスの結露、紙を横切る低い斜光と長い影、机の冷たい色を確認した。",
+    "anatomyAndIdentity": "人物、手指、人物参照は使用していない。",
+    "textAndBrands": "印は幾何学模様で、判読できる日付、屋号、ロゴ、透かしや史料固有の図柄が見られない。",
+    "cropping": "現行CSSでPC幅1440px、スマホ幅393pxの掲載サイズを再現し、記事の4:3と大カードの16:10の各画像で赤と黒の二列、黄土色の印が見えることを確認した。"
+  },
+  "readerComfort": {
+    "reviewedBy": "agent:visual-editor",
+    "hygieneSensitiveItemsOnFloor": [],
+    "placementNotes": "紙は清潔な青灰色の机の天板に置かれている。"
+  }
+}
