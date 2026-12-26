@@ -7,8 +7,8 @@ kind: feature
 template: feature
 status: draft
 publishAt: "2026-12-29T00:00:00+09:00"
-heroImage: "__AI_VISUAL_PENDING__"
-heroAlt: "冬の玄関で靴ひもを結ぶ架空の人物と椅子を描くAI生成ビジュアル"
+heroImage: "/images/articles/same-chair-next-year-hero.png"
+heroAlt: "青緑の上着を着た澄が冬の玄関で木の椅子に座り、靴ひもを結ぶAI生成ビジュアル"
 editorial:
   issueNumber: 161
   approvedPlan: "docs/editorial/plans/vol-006.md"
@@ -23,22 +23,23 @@ editorial:
     crossVolumeDecision: not-applicable
 visual:
   source: ai-generated
-  mode: pending
-  promptSummary: "十二月下旬の普段の外出前。架空の人物・澄が玄関の靴箱の脇にある椅子で靴ひもを結ぶ場面。"
-  intent: "靴を履く短い時間に使う椅子が、立ち上がったあとの通り道にも収まる暮らしを描く。履いている靴、椅子、玄関の関係と、用を済ませたら外へ出る普段の気配が伝わること。"
-  seasonalContext: "日本の十二月下旬。夕方が近い玄関を想定。地域、気温、積雪、日没時刻は設定しない。"
+  mode: photorealistic
+  promptSummary: "十二月下旬の夕方、靴箱の脇の木の椅子に腰掛けた架空の人物・澄が靴ひもを結ぶ場面を、廊下から斜めに見下ろす。"
+  intent: "椅子から靴箱、戸口までの位置関係を見せ、靴を履いてそのまま出かけられる場所に椅子を置く理由を伝える。"
+  seasonalContext: "2026年12月29日公開。日本の十二月下旬、夕方の玄関を想定。地域、気温、積雪、日没時刻は特定しない。"
   seasonalCues:
-    - "長袖の中間着と外出用の上着など、袖口や衿から寒い時期の重ね着が見える。"
-    - "玄関に残る低い冬の光。夕方の屋外と、足元の動作が読み取れる室内の明るさ。"
+    - "外出用の上着の袖口と襟元から、生成りの長袖ニットがのぞく。"
+    - "戸わきの細い窓から低い斜光が差し、青灰色の土間の途中で切れる。"
   seasonalAvoid:
-    - seasonally implausible layering
-    - "真夏の強い頭上光、地域を一律に雪景色にする演出、年末行事の飾り。"
+    - "半袖や盛夏の強い頭上光。"
+    - "一面の積雪、クリスマス装飾、歳末セールの表示。"
+  seasonalityReviewedBy: "agent:visual-editor"
   avoid:
     - real brand logos
     - real store signage
     - celebrity likeness
     - "実在の人物や住居を特定できる特徴、記念品として椅子を強調する演出。"
-    - "鍵や買い物袋など用途のある私物の床置き。"
+    - "鍵や飲食物などの私物を土間に直接置く描写。"
 tags:
   - 玄関
   - 椅子
