@@ -1,0 +1,70 @@
+{
+  "source": "ai-generated",
+  "usage": "volume-cover",
+  "visualMode": "illustration",
+  "volume": "vol-007",
+  "githubIssue": 173,
+  "editorialIntent": "Vol.007「一月、境目で足を止める」。いつもの入口で立ち止まったとき、足元の舗装と壁の光が変わる一瞬を描く。",
+  "subject": "赤茶色のニットのマフラーと濃いウール調のコートを着た架空の人物が、入口の段差の手前で立ち止まる。",
+  "setting": "日本の温帯域にある架空の建物の屋根付きの入口。2027年1月の曇った午後を想定した、濡れた舗道と光が返る壁。",
+  "composition": "戸口と濡れた舗道を斜めに見渡す目線の高さの中広景。画面の中央付近に横顔と足元を収め、壁、柱、段差で内外を区切る。",
+  "compositionFamily": "editorial-illustration",
+  "sceneFamily": "interior",
+  "perspective": "eye-level",
+  "humanPresence": "anonymous",
+  "cameraDistance": "medium-wide",
+  "visualTemperature": "mixed",
+  "visualDensity": "airy",
+  "dominantPalette": [
+    "warm ochre",
+    "slate blue",
+    "charcoal gray",
+    "brick red"
+  ],
+  "colorMood": "壁に返る黄土色の光と濡れた青灰色の舗道を対置し、赤茶のマフラーを小さな差し色にする。",
+  "creativeRationale": "入口で足を止めた姿と内外の光を一画面で読めるよう、壁と舗装をガッシュ風の大きな色面で描いた。",
+  "generationMode": "built-in image_gen",
+  "finalPrompt": "Create a single original, edge-to-edge 3:2 landscape cover artwork for KOTATSU, an independent Japanese journal of everyday life, January 2027. Theme: 一月、境目で足を止める — pausing for a moment where the air and light change. This is the unlettered cover image for use on a website, 1536 x 1024 preferred.\n\nHand-painted matte gouache with restrained colored-pencil grain, flat architectural planes and subtle textile detail. Eye-level medium-wide view from just inside a modest, fictional neighborhood building in temperate Japan, looking obliquely across its sheltered entry. Show a single fictional adult, small in the architecture but clear at thumbnail size, in side profile at center (about 54% across). Their two feet have come to rest naturally on sheltered exterior paving, just short of the sill. They are turning their attention toward the softer light inside. Ordinary midlength deep ink-gray wool coat, a small muted brick-red ribbed knit scarf at the collar, charcoal trousers, plain shoes, hands resting in coat pockets. Keep the figure fully within the middle 60 percent of the image height so the scarf, posture, and sill survive wide center crops. Make the bold change in surfaces and illumination the primary subject: pale warm ochre plaster and soft reflected light under the entry on the left; slate-blue paving and the diffuse light of an overcast January afternoon on the right. One continuous, readable sill or change in floor surface near the figure; strong simple shapes, spare surroundings, quiet open space, artful asymmetry. A small suggestion of rain-darkened pavement outside, no obvious weather spectacle. Palette of warm chalk ochre, ink gray, slate blue, and a small brick-red accent. Ordinary human scale, tactile, understated, never slick, cheerful, staged, or luxurious.\n\nUse a wholly invented character and setting, with no source-image references. No other people, labels, lettering, logos, signs, date numerals, border, mockup, festive decorations, snow, street traffic, branches or tree as a focal point, objects on the floor, display furniture, books, or commercial display. Skin and profile are simplified by the painterly distance. No visible hands.",
+  "promptSummary": "一月の架空の建物の入口で、赤茶のマフラーを巻いた人物が段差の前に立ち止まる。壁の暖色と濡れた舗道の寒色をガッシュ風の色面で描く。",
+  "caption": "濡れた舗道から、壁に光が返る入口へ。Vol.007「一月、境目で足を止める」の正式カバー。AI生成ビジュアル。",
+  "seasonalContext": "日本の温帯域の2027年1月。曇った日の濡れた外の舗道と、屋根の下で壁に返る光を想定する。",
+  "seasonalCues": [
+    "厚みのある濃色のコートに赤茶色のニットのマフラーを重ねている。",
+    "薄い灰色の空と濡れた青灰色の舗道に、入口の暖色の壁が隣り合う。"
+  ],
+  "seasonalAvoid": [
+    "積雪や正月行事を一月の共通風景として描くこと。",
+    "薄着や、真夏を想起させる強い頭上光。"
+  ],
+  "seasonalityReviewedBy": "agent:visual-editor",
+  "avoid": [
+    "real persons or recognizable buildings",
+    "lettering, signage or logos",
+    "holiday decorations or blanket snow",
+    "personal items on the ground"
+  ],
+  "similarityReviewedAgainst": [
+    "check-pencil-lead-before-replacing",
+    "old-calendar-beside-the-date",
+    "familiar-tree-branches"
+  ],
+  "visualDifference": "机越しに文具を見る人物、暦の紙面の接写、枝と屋根の切り絵を実画像で比較した。人物の手元や画面いっぱいの素材から離れ、入口の色面と段差に全身を組み合わせた。",
+  "previousVolumeCoverReviewedAgainst": "vol-006",
+  "coverDifference": "前号の写真調、自然の緑道、低い視点の広景、寒色中心から、ガッシュ風のイラスト、屋根付きの入口、目線の高さの中広景、暖色と寒色が隣り合う画面へ切り替えた。歩く姿から、立ち止まった横向きの姿へ変えた。",
+  "referenceSheetUse": "none; roster checked, no roster model or likeness reference used",
+  "reviewedBy": "agent:visual-editor",
+  "generatedAt": "2026-12-28T18:03:07+09:00",
+  "imageReview": {
+    "dimensions": "1536x1024",
+    "seasonality": "厚手のコート、赤茶のマフラー、曇り空、濡れた舗道を確認した。積雪と季節行事の装飾は見られない。",
+    "anatomyAndIdentity": "横顔と足が自然に接地していることを拡大して確認した。手はコートの中にあり、人物の参照画像は使っていない。",
+    "textAndBrands": "衣服、窓、戸口、壁と舗装を確認した。文字、ロゴ、標識は見られない。",
+    "retiredPatterns": "樹皮と枝の接写、彩色の暦と窓光、机上の細い部品と紫のニットを反復していない。",
+    "responsiveCrop": "ビルド済みの公開時レイアウトに今号の画像と見出しを当て、トップ、Vol.ページ、アーカイブをPC（1440×1100）とPixel 7相当で目視した。いずれも人物と段差が残る。スマートフォンのトップではタイトルと紹介文が上着に重なるが、顔、マフラー、足元と段差を確認できる。"
+  },
+  "readerComfort": {
+    "reviewedBy": "agent:visual-editor",
+    "hygieneSensitiveItemsOnFloor": [],
+    "placementNotes": "コートとマフラーは着用中で地面に触れない。靴以外に舗道や入口の床へ置いた私物はない。"
+  }
+}
