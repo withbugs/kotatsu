@@ -1,0 +1,71 @@
+{
+  "source": "ai-generated",
+  "visualMode": "photorealistic",
+  "volume": "vol-006",
+  "article": "same-chair-next-year",
+  "githubIssue": 161,
+  "editorialIntent": "椅子から靴箱、戸口までの位置関係を見せ、靴を履いてそのまま出かけられる場所に椅子を置く理由を伝える。",
+  "subject": "架空の人物・澄が靴箱の脇の木の椅子に腰を掛け、右の靴ひもを両手で結ぶ。",
+  "setting": "十二月下旬の夕方。架空の日本の住まいの玄関。廊下と青灰色の土間の間に段差があり、戸の脇の細い窓から光が入る。",
+  "composition": "横長4:3。廊下から斜めに見下ろす中広景。人物と椅子を中央左に置き、足元から戸口まで物のない土間を右に残す。",
+  "compositionFamily": "human-environment",
+  "sceneFamily": "interior",
+  "perspective": "high-angle",
+  "humanPresence": "anonymous",
+  "cameraDistance": "medium-wide",
+  "visualTemperature": "cool",
+  "visualDensity": "airy",
+  "dominantPalette": [
+    "slate blue-gray",
+    "petrol teal",
+    "oatmeal",
+    "weathered wood",
+    "charcoal"
+  ],
+  "colorMood": "青灰色の土間と青緑の上着を基調に、生成りの編み地と足元をかすめる冬の光を添えた。",
+  "creativeRationale": "腕の動きと靴だけに寄らず、椅子が靴箱の脇にあり、履き終えた足元から戸口まで歩けることを一画面で伝えるため、冬の玄関の奥行きを写真調の中広景で描いた。",
+  "generationMode": "built-in image_gen",
+  "finalPrompt": "Use case: photorealistic-natural editorial storytelling. Generate one original landscape 4:3 feature hero for KOTATSU, an independent Japanese lifestyle magazine. A quiet, wholly fictional Japanese home in late December, late afternoon. Look obliquely down from the indoor hallway at a modest genkan, from a mildly elevated three-quarter side angle at medium-wide distance. A single fictional adult, Sumi, with tied-back dark hair and an ordinary unposed profile angled down, sits on one plain, lightly worn wooden chair with a clearly visible backrest. The chair is alongside a low, simple closed shoe cabinet and turned slightly toward the closed front door. Show the practical geometry: upper wooden hallway floor and a single low step down to matte blue-gray genkan tile; both of Sumi's feet wear a matched pair of unbranded dark lace-up shoes on the lower tile; from the chair, an unobstructed strip of tile leads toward the front door. Sumi leans forward comfortably and is tying the right shoelace, using two naturally proportioned hands holding one end each close to the right shoe, a single lace through its eyelets. The other shoe is already tied. Keep the entire chair, seated gesture, hands, and both shoes inside the middle 72 percent vertically and horizontally, with breathing room below the shoes for a centered 16:10 crop as well as 4:3 mobile. Keep the chair, cabinet and human action legible at mobile width. On the top of the shoe cabinet, one small key with a plain ring can rest on a shallow ceramic tray. No other possessions. Winter cues: an open muted petrol-teal outdoor jacket over a pale oatmeal ribbed long-sleeved knit, charcoal trousers, and a short oblique patch of late-afternoon light from a narrow frosted sidelight ending halfway across the tile. Cool slate and plaster off-white, pale worn ash, muted teal. Natural exposure with discernible detail in hands and lace against the floor, quiet lived-in textures. Everyday architecture and absorbed body language. No other people, reference faces, real address, recognizable landmarks, logos, writing, watermarks, snow, holiday decor, tabletop still life, clutter, food or belongings on the tile. Only shoes and furniture legs can touch the floor. No extra fingers, limbs or duplicate laces. Image only.",
+  "promptSummary": "十二月下旬の夕方、靴箱の脇の木の椅子に腰掛けた架空の人物・澄が靴ひもを結ぶ場面を、廊下から斜めに見下ろす。",
+  "caption": "十二月の夕方、澄は玄関の椅子に腰を掛けて靴ひもを結ぶ。土間を横切る光の先に戸口がある。AI生成ビジュアル。",
+  "seasonalContext": "2026年12月29日公開。日本の十二月下旬、夕方の玄関を想定。地域、気温、積雪、日没時刻は特定しない。",
+  "seasonalCues": [
+    "外出用の上着の袖口と襟元から、生成りの長袖ニットがのぞく。",
+    "戸わきの細い窓から低い斜光が差し、青灰色の土間の途中で切れる。"
+  ],
+  "seasonalAvoid": [
+    "半袖や盛夏の強い頭上光。",
+    "一面の積雪、クリスマス装飾、歳末セールの表示。"
+  ],
+  "seasonalityReviewedBy": "agent:visual-editor",
+  "avoid": [
+    "real brand logos",
+    "real store signage",
+    "celebrity likeness",
+    "実在の人物や住所を示す特徴、可読文字、透かし。",
+    "鍵や飲食物、衣服などの私物を土間に直接置く描写。",
+    "灰色の掲示板に並ぶ色紙、緑のソファでの読書、円形の敷物と黒い鉄瓶。"
+  ],
+  "similarityReviewedAgainst": [
+    "check-pencil-lead-before-replacing",
+    "old-calendar-beside-the-date",
+    "familiar-tree-branches"
+  ],
+  "visualDifference": "直近の机で筆記具を見比べる人物の中景、暦の紙肌の接写、枝を見上げる屋外コラージュと比較した。廊下から斜めに見下ろし、玄関の段差と戸口までの余白の中に、靴を履く一人の全身を収めた。",
+  "sameCategoryReviewedAgainst": "a-few-words-of-appreciation",
+  "categoryVisualDifference": "Vol.005で扉の近くに立つ二人と重ね椅子を目線の高さのガッシュで描いた画面から、写真調、高い視点、一人の生活動作と玄関の関係、青灰色の土間を軸にした寒色へ変更した。Vol.004の立ち姿と顔が中心の昼の中景とも異なり、足元の動きと戸口までの距離を見せる。",
+  "reviewedBy": "agent:visual-editor",
+  "generatedAt": "2026-12-26T18:07:54+09:00",
+  "imageReview": {
+    "dimensions": "1448x1086",
+    "seasonality": "上着と長袖ニットの重なり、窓から斜めに入って土間の途中で切れる光を確認した。",
+    "anatomyAndIdentity": "両手の指と靴ひもの接点、両足の接地、体と座面のつながりを拡大確認した。参照画像を使わず新規生成した架空人物で、目視上、既知の実在人物への明らかな類似は見られない。",
+    "textAndBrands": "服、靴、鍵、靴箱、戸と背景に可読文字、ロゴ、透かし、場所を特定できる表示は見られない。",
+    "cropping": "PC相当の605×454、スマホ相当の354×266、16:10カードの中央トリミングを確認した。いずれにも椅子の背、靴を履く姿勢、ひもに触れる手、戸口へ続く土間が残る。"
+  },
+  "readerComfort": {
+    "reviewedBy": "agent:visual-editor",
+    "hygieneSensitiveItemsOnFloor": [],
+    "placementNotes": "鍵は靴箱の天板の陶器皿に置かれている。青灰色の土間に触れるのは履いている靴と椅子の脚で、飲食物や私物は直接置かれていない。"
+  }
+}
