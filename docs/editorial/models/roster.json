@@ -13,7 +13,9 @@
       "identityNotes": "Short softly wavy black bob, full brows, small gap between the front teeth, open attentive expression.",
       "editorialPersona": "Mends a cloth tote, buys one seasonal flower, and walks to a neighborhood bakery on quiet mornings.",
       "editorialRange": ["LIFE", "WEEKEND", "STYLE"],
-      "referenceImage": "docs/editorial/models/references/k-01-nao.png"
+      "referenceImage": "docs/editorial/models/references/k-01-nao.png",
+      "referenceCommit": "e7ea3fe4db618e0691183cd6634eb368a8a8428d",
+      "referenceSha256": "b645948f77160228afc4b9dfa932b44b6b10d05768b68468c46d47781bc4cbd4"
     },
     {
       "id": "K-02-RUI",
@@ -24,7 +26,9 @@
       "identityNotes": "Short side-parted dark hair, tapered nape, hooded eyes, small mole near the right eyebrow.",
       "editorialPersona": "Keeps a weather notebook, cooks one seasonal soup well, repairs textiles, and chooses a bicycle when time allows.",
       "editorialRange": ["LIFE", "WEEKEND", "CULTURE"],
-      "referenceImage": "docs/editorial/models/references/k-02-rui.png"
+      "referenceImage": "docs/editorial/models/references/k-02-rui.png",
+      "referenceCommit": "e7ea3fe4db618e0691183cd6634eb368a8a8428d",
+      "referenceSha256": "869306789d04478ecc280c50f85a599923715dfb80133a29559a1307023b75ee"
     },
     {
       "id": "K-03-SOU",
@@ -35,7 +39,9 @@
       "identityNotes": "Unruly dark hair with one silver patch, narrow face, round glasses, faint moustache and chin stubble.",
       "editorialPersona": "Visits secondhand bookshops, repairs shoes, hand-grinds Sunday coffee, and keeps a folded street map.",
       "editorialRange": ["STYLE", "CULTURE", "WEEKEND", "SHOPPING"],
-      "referenceImage": "docs/editorial/models/references/k-03-sou.png"
+      "referenceImage": "docs/editorial/models/references/k-03-sou.png",
+      "referenceCommit": "e7ea3fe4db618e0691183cd6634eb368a8a8428d",
+      "referenceSha256": "501bfb09be705dffdb859d5e312649ce2abb3a40cd7934cb3a2893b2177a1bb2"
     },
     {
       "id": "K-04-MIKI",
@@ -46,7 +52,9 @@
       "identityNotes": "Loose shoulder-length curls with a broad silver streak, strong cheekbones, birthmark near the left jaw.",
       "editorialPersona": "Enjoys an old compact car, local ceramics, Saturday markets, and records played from beginning to end.",
       "editorialRange": ["LIFE", "CULTURE", "PEOPLE", "SHOPPING"],
-      "referenceImage": "docs/editorial/models/references/k-04-miki.png"
+      "referenceImage": "docs/editorial/models/references/k-04-miki.png",
+      "referenceCommit": "e7ea3fe4db618e0691183cd6634eb368a8a8428d",
+      "referenceSha256": "9bdc3db20b50937d5103cb2a0b2637ff2f1f6144819e0125a166126b1eb8e1cc"
     },
     {
       "id": "K-05-KEI",
@@ -57,7 +65,9 @@
       "identityNotes": "Close-cropped salt-and-pepper hair, short gray beard, round face, deep laugh lines, capable hands.",
       "editorialPersona": "Cleans tools after use, grows balcony herbs, listens to jazz without multitasking, and records repairs in a notebook.",
       "editorialRange": ["LIFE", "CULTURE", "PEOPLE", "SHOPPING"],
-      "referenceImage": "docs/editorial/models/references/k-05-kei.png"
+      "referenceImage": "docs/editorial/models/references/k-05-kei.png",
+      "referenceCommit": "e7ea3fe4db618e0691183cd6634eb368a8a8428d",
+      "referenceSha256": "47c971d50ac82838b3055cbef02dd0f8ea76f8b9991807f96900e0bf0f4208d5"
     },
     {
       "id": "K-06-FUMI",
@@ -68,7 +78,9 @@
       "identityNotes": "Chin-length silver bob, angular face with visible age lines, muted-red round glasses, composed witty expression.",
       "editorialPersona": "Takes slow train trips, visits museums alone, wraps books in cloth, sends seasonal letters, and repairs hems without seeking perfection.",
       "editorialRange": ["WEEKEND", "CULTURE", "PEOPLE", "LIFE"],
-      "referenceImage": "docs/editorial/models/references/k-06-fumi.png"
+      "referenceImage": "docs/editorial/models/references/k-06-fumi.png",
+      "referenceCommit": "e7ea3fe4db618e0691183cd6634eb368a8a8428d",
+      "referenceSha256": "8d271982aa75836720674a1d869ddcb0dd231d9c0d5464d8f48640805a9acf80"
     }
   ]
 }

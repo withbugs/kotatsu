@@ -2,7 +2,9 @@
 
 KOTATSU uses recurring, entirely fictional AI-generated adults as exclusive editorial models. From Vol. 003 onward, each volume reserves one article for a roster model through its visual program; the visual editor chooses the person whose editorial persona best serves that article. Their faces and full bodies may appear when a person genuinely improves the story. They are not based on photographed people, stock models, celebrities, public figures, or named real individuals.
 
-The source of truth is `roster.json`. Reference sheets in `references/` are internal identity and persona locks, not article images and not assets to publish directly.
+The source of truth is `roster.json`. Each `referenceImage` is a **path in the pinned Git commit**, not a file in the checkout. Sheets are internal identity references, never site assets.
+
+From the repository root, run `node scripts/editorial/inspect-archived-image.mjs --model K-03-SOU` with the selected roster ID. Open the printed worktree-local path under `.kotatsu-references/` for generation and comparison. Do not edit it, share it between worktrees or copy it to `public/`. If verification fails, stop and check the full clone and the roster pin. Content checks verify all sheets in memory without extracting them.
 
 ## Editorial idea
 

@@ -4,6 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { archivedImage, archivedPaths, verifyImage } from './scripts/editorial/archived-images.mjs';
+import { assertNoPublishedReferences } from './scripts/editorial/model-references.mjs';
 
 const base = '/kotatsu';
 const imageArchive = {
@@ -26,6 +27,7 @@ const imageArchive = {
         writeFileSync(dest, archivedImage(url), { flag: 'wx' });
         verifyImage(url, readFileSync(dest));
       }
+      assertNoPublishedReferences(fileURLToPath(dir));
     }
   }
 };

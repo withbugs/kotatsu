@@ -75,7 +75,9 @@ Use a full Git clone. The [archive index](scripts/editorial/archived-images.json
 
 Use `pnpm build:check` for disposable local verification. It leaves existing `dist` and review artifacts alone and keeps its own output on failure. Use `pnpm build` for preview, visual tests and deployment.
 
-For a later archive PR, keep the current and preceding volumes local. Append a batch with the full published main commit and checksums, remove only its byte-matched PNGs from the checkout and retain all sidecars. Never change an earlier batch or move images from an open article PR. Check the dev URLs and built PNGs against the originals before merging.
+For a later archive PR, keep the current and preceding volumes local. Advance only after the new volume's first article is live on Pages, not on its planned date or cover merge. Append a batch with the full published main commit and checksums, remove only its byte-matched PNGs from the checkout and retain all sidecars. Never change an earlier batch or move images from an open article PR. Check the dev URLs and built PNGs against the originals before merging.
+
+[Model reference sheets](docs/editorial/models/README.md) use separate Git pins and SHA-256 checks in the roster. Only request a sheet when using that model. Never add a sheet to the public archive index.
 
 ## Branch And Publishing Rules
 
