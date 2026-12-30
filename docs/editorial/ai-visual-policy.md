@@ -11,6 +11,7 @@ KOTATSUでは、撮影した写真を使用しない。誌面に使うすべて�
 - 実在ブランドのロゴ、商標、著名人の顔、実在店舗の看板を生成しない。
 - 記事ごとに、hero画像、本文画像、キャプション、alt、生成意図を残す。
 - Vol.ごとに、正式カバー画像、sidecar metadata、coverAlt、生成意図を残す。
+- 比較する過去画像が `scripts/editorial/archived-images.json` にある場合は、`node scripts/editorial/inspect-archived-image.mjs <frontmatterの画像パス>` で取り出し、表示された一時ファイルを開いて確認する。検証できない場合は画像確認を省略しない。新規画像は従来どおりpublicへ置く。
 
 ## 表記ルール
 

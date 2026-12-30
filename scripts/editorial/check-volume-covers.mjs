@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { hasImage } from './archived-images.mjs';
 
 const root = process.cwd();
 const volumeDir = path.join(root, 'src', 'content', 'volumes');
@@ -41,7 +42,7 @@ function validateCoverImage(volume, rel, errors) {
   }
 
   const imagePath = path.join(publicDir, String(coverImage).replace(/^\//, ''));
-  if (!fs.existsSync(imagePath)) {
+  if (!hasImage(String(coverImage))) {
     errors.push(`${rel}: volume cover image does not exist in public/: ${coverImage}`);
     return;
   }

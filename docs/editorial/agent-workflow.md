@@ -158,7 +158,7 @@ Article Issueには公開予定日、公開予定週、または `publishAt` を
 3. 進行編集は本文と `editorial` metadataを正式計画・公開日に照合し、実画像を拡大して季節、多様性、モデル同一性、床置き防止をポリシーと照合する。通過分だけcopy-editorへreadyで渡す。
 4. 校正は同じbranchで文体、事実、禁止表現、読者信頼に加えて計画・公開時期・別Vol.参照を独立確認し、`integrityReview` を記録してreviewへ戻す。別Vol.参照を残す場合はacceptedとしても進行編集承認待ちにする。
 5. 進行編集は残修正がなく `integrityReview` がpassedで、別Vol.参照がある場合は `managingEditorApproval` もapprovedの場合だけ `pnpm article:schedule -- --slug=<slug>` を実行する。続けて `pnpm article:handoff -- --slug=<slug>` を実行し、出力されたstate labelとagent labelをそのままIssueへ反映する。未来時刻ならplanned、到来済みならpublisher + publishへ進め、更新後のIssueを再取得して一致を確認する。
-6. 公開担当は `pnpm publish:check -- --candidate=<slug>`、`pnpm article:publish -- --slug=<slug>`、`pnpm check`、`pnpm build` を順に通す。PRのCIとVisual Checkを `pnpm recovery:actions` で機械判定し、stale runは限定回数だけ自動再実行する。成功後に `pnpm visual:artifact -- --run-id=<run id> --repo=withbugs/kotatsu` を終了まで待ち、列挙されたdesktop/mobile画像をすべて開いてから最終記事PRをmainへmergeする。
+6. 公開担当は `pnpm publish:check -- --candidate=<slug>`、`pnpm article:publish -- --slug=<slug>`、`pnpm check`、`pnpm build:check` を順に通す。PRのCIとVisual Checkを `pnpm recovery:actions` で機械判定し、stale runは限定回数だけ自動再実行する。成功後に `pnpm visual:artifact -- --run-id=<run id> --repo=withbugs/kotatsu` を終了まで待ち、列挙されたdesktop/mobile画像をすべて開いてから最終記事PRをmainへmergeする。
 
 記事状態は必ず `draft -> scheduled -> published` とする。公開担当はfrontmatterを手作業でpublishedにしない。
 

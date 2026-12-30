@@ -9,8 +9,10 @@ KOTATSUの予定済みエージェントは、GitHub Issue、Pull Request、Acti
 全予定実行は、最初の通信で `node scripts/editorial/kotatsu-git-remote.mjs fetch origin main` を実行する。取得成功後、この文書を `git show origin/main:docs/editorial/github-access-policy.md` で読み、次の順序で準備する。
 
 1. `git status --porcelain` が空なら `git switch --detach origin/main` を実行する。dirtyなら変更を削除・復元せず準備を中断する。
-2. `pnpm install --offline --frozen-lockfile --ignore-scripts` を実行する。不足時は外部取得へ切り替えない。
-3. 最新mainのrule-hierarchy、agent-workflow、recovery-workflowと担当role cardを読み、Execution Priorityから着手対象を決める。古いHEADの正本スクリプトは実行しない。
+2. 最新mainのrule-hierarchy、agent-workflow、recovery-workflowと担当role cardを読み、Execution Priorityから着手対象を決める。古いHEADの正本スクリプトは実行しない。GitHub照会・月次計画判定・milestone確認などNode標準機能だけで済む確認には依存の展開は不要。必須の確認や復旧判定を省略しない。
+3. 実作業、Issueのrunning化、外部パッケージを使う判定・検査のいずれかの前に、そのworktreeで `pnpm install --offline --frozen-lockfile --ignore-scripts` を実行する。lockfileが変わった場合は再準備する。不足時は外部取得へ切り替えない。
+
+通常・復旧ともに対象なしで、成果物・変更・委任・エラー・未完了作業が一切ないroot実行のみ、最終報告の先頭行と受信箱の件名を「KOTATSU：対象なし・成果物なし」とする。確認や保持が必要な回には使わない。予定実行自身が作業コピーを削除しない。
 
 fetch、switch、offline installには、初回呼び出しから `sandbox_permissions: "require_escalated"` を指定する。準備未完了ならIssueをrunningへ変更しない。
 
