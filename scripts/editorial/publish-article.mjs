@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { hasImage } from './archived-images.mjs';
 import { validateEditorialIntegrity } from './editorial-integrity.mjs';
 import {
   evaluatePublishCandidate,
@@ -41,7 +42,7 @@ function validateFormalVolumeCover(article) {
   }
 
   const imagePath = path.join(root, 'public', String(coverImage).replace(/^\//, ''));
-  if (!fs.existsSync(imagePath)) {
+  if (!hasImage(String(coverImage))) {
     errors.push(`${rel}: formal volume cover image does not exist in public/: ${coverImage}`);
     return errors;
   }

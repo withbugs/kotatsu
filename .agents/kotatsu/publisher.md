@@ -26,7 +26,7 @@ draftまたは未来日時の記事は公開せず、理由をコメントして
 1. `pnpm publish:check -- --candidate=<slug>`
 2. `pnpm article:publish -- --slug=<slug>`
 3. `pnpm check`
-4. `pnpm build`
+4. `pnpm build:check`（通常と同じ全画像入りビルド。成功時に今回の一時出力だけを片付け、失敗時は診断用に残す）
 5. CIとVisual Checkのrun idと記事PR head SHAを `pnpm recovery:actions -- --ci-run=<id> --visual-run=<id> --head-sha=<sha> --apply` へ渡す。`ready`なら返されたVisual Check run idで `pnpm visual:artifact -- --run-id=<id> --repo=withbugs/kotatsu` を完了まで待ち、列挙されたdesktop/mobile screenshotをすべて画像として開いて大きな崩れがないことを確認
 6. 最終記事PRをmainへmergeし、`recovery-workflow.md` のPublic Page Verificationで公開確認の成功証跡を取得する。
 

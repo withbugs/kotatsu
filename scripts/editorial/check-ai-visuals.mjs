@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { archivedPaths, hasImage } from './archived-images.mjs';
 import { diversityPolicyEffectiveAt, seasonalPolicyEffectiveAt } from './visual-policy-dates.mjs';
 import {
   countVisualDifferences,
@@ -239,13 +240,16 @@ for (const current of chronologicalArticles) {
 }
 
 const metadataByImage = new Map();
+for (const url of archivedPaths) {
+  if (!referencedImages.has(url)) errors.push('Unreferenced archive image: ' + url);
+}
 for (const [image, reference] of referencedImages) {
   if (!image.startsWith('/')) {
     errors.push(`${image}: image path must be root-relative`);
     continue;
   }
   const imagePath = path.join(publicDir, image.slice(1));
-  if (!fs.existsSync(imagePath)) {
+  if (!hasImage(image)) {
     errors.push(`${image}: image file does not exist in public/`);
     continue;
   }

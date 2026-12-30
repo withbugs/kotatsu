@@ -67,7 +67,15 @@ Scheduled agents that change repository files run in disposable worktrees. They 
 
 Two repository-scoped brokers validate unattended network operations before invoking `gh` or remote Git. `.codex/rules/kotatsu-scheduled-network.rules` permits only those brokers and the repository-locked milestone closeout command, so scheduled worktrees can reach the durable Issue/PR queue without granting arbitrary shell network access, main pushes, or force pushes.
 
-After the broker refreshes `origin/main`, each scheduled worktree runs `pnpm install --offline --frozen-lockfile --ignore-scripts`. This restores dependencies only from the frozen lockfile and the existing local pnpm store, without registry access or package lifecycle scripts.
+Scheduled worktrees inspect the queue first. Before work or a dependency-backed check they run `pnpm install --offline --frozen-lockfile --ignore-scripts`. A read-only pass using only built-in Node modules needs no install.
+
+### Archived images
+
+Use a full Git clone. The [archive index](scripts/editorial/archived-images.json) pins the original PNGs of Vol. 001–004 to a commit and individual SHA-256 hashes. Their paths, metadata and public URLs stay the same. Development serves them on demand; builds verify and emit all originals. A missing revision, conflicting local copy or changed image stops the build. Do not rewrite the pinned history. Shallow clones need the archived revision before building.
+
+Use `pnpm build:check` for disposable local verification. It leaves existing `dist` and review artifacts alone and keeps its own output on failure. Use `pnpm build` for preview, visual tests and deployment.
+
+For a later archive PR, keep the current and preceding volumes local. Append a batch with the full published main commit and checksums, remove only its byte-matched PNGs from the checkout and retain all sidecars. Never change an earlier batch or move images from an open article PR. Check the dev URLs and built PNGs against the originals before merging.
 
 ## Branch And Publishing Rules
 
