@@ -1,7 +1,6 @@
-import { execFileSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
+import { readGitImage, verifyImageBytes } from './git-image.mjs';
 
 // Published paths are immutable. The pinned revision is an ancestor of main,
 // not a branch tip or a remote download performed by an editorial worker.
@@ -18,25 +17,13 @@ for (const { commit, files } of batches) {
 export const archivedPaths = [...images.keys()];
 
 export function verifyImage(url, bytes) {
-  if (createHash('sha256').update(bytes).digest('hex') !== images.get(url)?.digest) {
-    throw new Error('Archive image checksum mismatch: ' + url);
-  }
-  return bytes;
+  return verifyImageBytes(url, bytes, images.get(url)?.digest);
 }
 
 export function archivedImage(url) {
   if (!images.has(url)) throw new Error('Unknown archive path: ' + url);
-  const { commit } = images.get(url);
-  let bytes;
-  try {
-    bytes = execFileSync('git', ['--no-replace-objects', 'cat-file', 'blob', commit + ':public' + url], {
-      maxBuffer: 32 * 1024 * 1024, windowsHide: true,
-      env: { ...process.env, GIT_NO_LAZY_FETCH: '1' }
-    });
-  } catch (cause) {
-    throw new Error('Missing Git archive for ' + url + '. Use a full clone including ' + commit, { cause });
-  }
-  return verifyImage(url, bytes);
+  const { commit, digest } = images.get(url);
+  return readGitImage(commit, 'public' + url, digest);
 }
 
 export function hasImage(url) {

@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { archivedPaths, hasImage } from './archived-images.mjs';
+import { modelReference } from './model-references.mjs';
 import { diversityPolicyEffectiveAt, seasonalPolicyEffectiveAt } from './visual-policy-dates.mjs';
 import {
   countVisualDifferences,
@@ -153,14 +154,12 @@ const roster = readJson(modelRosterPath, errors, path.relative(root, modelRoster
 const modelById = new Map((roster?.models || []).map((model) => [model.id, model]));
 const rosterIds = new Set(modelById.keys());
 
-for (const model of modelById.values()) {
-  if (!hasText(model.referenceImage)) {
-    errors.push(`${path.relative(root, modelRosterPath)}: model ${model.id} is missing referenceImage`);
-    continue;
-  }
-  const referencePath = path.join(root, model.referenceImage);
-  if (!fs.existsSync(referencePath)) {
-    errors.push(`${path.relative(root, modelRosterPath)}: model ${model.id} reference image does not exist: ${model.referenceImage}`);
+if (!modelById.size) errors.push('Missing fictional model roster');
+for (const id of rosterIds) {
+  try {
+    modelReference(roster.models, id);
+  } catch (error) {
+    errors.push(`${path.relative(root, modelRosterPath)}: ${id}: ${error.message}`);
   }
 }
 

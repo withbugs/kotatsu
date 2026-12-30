@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .kotatsu-check-*/
+.kotatsu-references/
 .astro/
 playwright-report/
 test-results/
